@@ -1,0 +1,6 @@
+{
+  "name": "MG AI",
+  "description": "Personal AI assistant with Hindi, Hinglish, and English support, voice interaction, YouTube Studio creator tools, and AI prompt studio powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

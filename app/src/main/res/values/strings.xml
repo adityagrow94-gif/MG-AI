@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MG AI</string>
+    <string name="brand_tagline">Personal AI • Hindi • Hinglish • English</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_chat">AI Chat</string>
+    <string name="nav_youtube_studio">YouTube Studio</string>
+    <string name="nav_ai_tools">AI Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="new_chat">New Chat</string>
+    <string name="chat_history">Chat History</string>
+    <string name="no_chat_history">No past conversations yet</string>
+    <string name="type_message_hint_hi">MG AI से कुछ भी पूछें… (Hindi / Hinglish / English)</string>
+    <string name="type_message_hint_en">Ask MG AI anything… (Hindi / Hinglish / English)</string>
+    <string name="voice_listening">Listening… Speak in Hindi, Hinglish, or English</string>
+    <string name="voice_tap_to_speak">Tap orb to speak</string>
+    <string name="mic_permission_needed">Microphone permission is needed for voice input.</string>
+    <string name="copy_success">Copied to clipboard</string>
+</resources>
